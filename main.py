@@ -10,12 +10,17 @@ Stories, all reported on 27 November 2026:
      Kuwait blame Iran, Iran denies it.
   2. United States: the US clears SpaceX to launch up to a million
      satellites for orbital data centres.
-  3. Philippines: Mount Mayon erupts, ash 3,000 metres high.
+  3. The Gulf: the US disables a ship breaching the Iran
+     blockade, two tankers hit mines in the Strait of Hormuz,
+     and a strike hits Saudi Arabia's Jazan refinery, killing
+     one worker.
   4. United States: a Thanksgiving storm cuts power to about a
      million people and delays more than 6,000 flights.
   5. New Zealand: the final election count leaves the ruling
-     coalition one seat short of a majority.
-Footer: Gaza, Egypt, chess and football stories from the same day.
+     coalition with 65 of 130 seats, one short of a majority,
+     and the Opportunity Party holding the balance.
+Footer: Mount Mayon, Gaza, Egypt, Zelensky's warning, the EU
+summit, Myanmar and chess stories from the same day.
 """
 
 import os
@@ -238,13 +243,17 @@ def icon_satellite(x, y):
     disc(x + 128, y + 22, 3, WHITE)
 
 
-def icon_volcano(x, y):
-    triangle(x + 10, y + 100, x + 74, y + 8, x + 138, y + 100, ORANGE)
-    triangle(x + 52, y + 100, x + 74, y + 44, x + 96, y + 100, RED)
-    disc(x + 62, y + 14, 12, GREY)
-    disc(x + 84, y + 10, 10, GREY)
-    disc(x + 74, y + 4, 8, DARKGREY)
-    fill(x + 70, y + 44, 8, 56, RED)
+def icon_ship(x, y):
+    # a cargo ship on waves, with a burst above it
+    fill(x + 58, y + 18, 6, 28, INK)
+    fill(x + 64, y + 18, 20, 10, GOLD)
+    fill(x + 30, y + 44, 60, 20, RED)
+    fill(x + 10, y + 64, 128, 20, INK)
+    triangle(x + 138, y + 64, x + 148, y + 64, x + 138, y + 84, INK)
+    fill(x + 6, y + 92, 136, 4, BLUE)
+    fill(x + 20, y + 100, 110, 4, TEAL)
+    disc(x + 118, y + 30, 8, ORANGE)
+    disc(x + 130, y + 40, 5, GOLD)
 
 
 def icon_storm(x, y):
@@ -310,8 +319,8 @@ def main():
           "MIDDLE EAST  -  KUWAIT",
           "DRONE ATTACK KILLS 2 ITALIANS",
           "Italy and Kuwait blame Iran for a drone strike in\n"
-          "Kuwait. Tehran denies any role. Two technicians\n"
-          "are dead, and tensions rise across the Gulf.",
+          "Kuwait. Two Rheinmetall technicians are dead,\n"
+          "two more wounded. Tehran denies any role.",
           icon_drone)
 
     # Four stories in a 2 x 2 grid
@@ -321,16 +330,17 @@ def main():
           "SpaceX may launch up to\n"
           "a million satellites for\n"
           "orbital data centres.\n"
-          "Debris fears debated.",
+          "FCC clears Starmind plan.",
           icon_satellite)
     panel(520, 410, 480, 232, ORANGE,
-          "ASIA  -  PHILIPPINES",
-          "MOUNT MAYON ERUPTS",
-          "Ash soars 3,000 metres\n"
-          "over the Philippines.\n"
-          "Warnings of a larger\n"
-          "eruption to come.",
-          icon_volcano)
+          "GULF  -  ENERGY AND SHIPPING",
+          "GULF SHIPS HIT\nAS BLOCKADE BITES",
+          "US disables a ship\n"
+          "in the Iran blockade.\n"
+          "Two tankers hit mines.\n"
+          "Saudi refinery hit,\n"
+          "1 worker killed.",
+          icon_ship)
     panel(24, 658, 480, 232, TEAL,
           "WEATHER  -  UNITED STATES",
           "THANKSGIVING\nSTORM CUTS POWER",
@@ -342,20 +352,23 @@ def main():
     panel(520, 658, 480, 232, GREEN,
           "POLITICS  -  NEW ZEALAND",
           "NZ COALITION ONE\nSEAT SHORT",
-          "Final count leaves the\n"
-          "ruling coalition short\n"
-          "of a majority.\n"
-          "Talks begin.",
+          "65 of 130 seats, one\n"
+          "short. Opportunity\n"
+          "Party holds the\n"
+          "balance. Talks begin.",
           icon_ballot)
 
     # Footer: also today, lines laid out in sequence so none overlap
     fill(24, 906, 976, 94, INK)
     draw_text(40, 916, "ALSO TODAY", 2, GOLD)
     fy = draw_wrapped(40, 938,
-                      "GAZA - ISRAEL KILLS 10, INCLUDING A DEPUTY MINISTER  *  "
-                      "EGYPT - TANKER FIRE KILLS 31, DRIVER ARRESTED  *  "
-                      "CHESS - GUKESH AND SINDAROV DRAW GAME 3  *  "
-                      "FOOTBALL - LILLE END BAYERN'S UNBEATEN RUN",
+                      "MAYON ERUPTS, ASH 3,000 M  *  "
+                      "GAZA - ISRAEL KILLS 10  *  "
+                      "EGYPT - TANKER FIRE KILLS 31  *  "
+                      "ZELENSKY WARNS OF MAJOR RUSSIAN STRIKE  *  "
+                      "EU SUMMIT ENDS WITH NO UKRAINE DEAL  *  "
+                      "MYANMAR REJECTS ICJ RULING  *  "
+                      "CHESS - GUKESH AND SINDAROV DRAW GAME 3",
                       944, 2, WHITE)
 
     write_png()

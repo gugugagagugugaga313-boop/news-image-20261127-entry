@@ -17,13 +17,18 @@ bytes). Five stories, across regions and fields:
    and Kuwait blame Iran, Iran denies any role.
 2. **United States, space** — the US clears SpaceX to launch up to
    a million satellites for orbital data centres.
-3. **Philippines** — Mount Mayon erupts, ash 3,000 metres high.
+3. **The Gulf** — the US disables a ship breaching the Iran
+   blockade, two tankers hit mines in the Strait of Hormuz, and
+   a strike hits Saudi Arabia's Jazan refinery, killing one worker.
 4. **United States, weather** — a Thanksgiving storm cuts power to
    nearly a million people and delays more than 6,000 flights.
 5. **New Zealand** — the final election count leaves the ruling
-   coalition one seat short of a majority.
+   coalition with 65 of 130 seats, one short of a majority, and
+   the Opportunity Party holding the balance.
 
-The footer adds the same day's Gaza, Egypt, chess and football news.
+The footer adds the same day's Mount Mayon eruption, Gaza, Egypt,
+Zelensky's warning of a major Russian strike, the EU summit ending
+with no Ukraine deal, Myanmar rejecting the ICJ ruling, and chess news.
 
 ## Run it
 
